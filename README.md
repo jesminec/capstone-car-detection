@@ -11,7 +11,7 @@
 ## 📁 Project Structure
 
 ```
-capstone-car-detection/
+stanford-cars-detection-segmentation/
 │
 ├── Capstone_project_car_detection_Group3_Final-2.ipynb   # Main Jupyter Notebook
 ├── Capstone_project_car_detection_Group3_Final-2.html    # HTML export
